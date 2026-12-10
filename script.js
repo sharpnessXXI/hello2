@@ -9,8 +9,8 @@ for (let i = 0; i < 81; i++) {
 
   // 10番目のマスに金を置く
   if (i === 9) {
-    cell.textContent = "金";
-  }
+  cell.textContent = "TEST";
+}
 
   board.appendChild(cell);
 }
