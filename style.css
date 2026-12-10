@@ -1,7 +1,15 @@
-
 #board {
   width: 450px;
   height: 450px;
+
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  grid-template-rows: repeat(9, 1fr);
+
   background-color: #D6AA68;
 }
 
+.cell {
+  border: 1px solid #76502C;
+  box-sizing: border-box;
+}
