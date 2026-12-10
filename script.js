@@ -1,3 +1,5 @@
+alert("script.js は読み込まれています");
+
 const board = document.getElementById("board");
 
 for (let i = 0; i < 81; i++) {
